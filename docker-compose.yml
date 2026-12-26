@@ -1,0 +1,7 @@
+services:
+  civnet-bot:
+    build: .
+    container_name: civnet-bot
+    restart: unless-stopped
+    env_file:
+      - .env
